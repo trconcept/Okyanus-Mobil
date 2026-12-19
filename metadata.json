@@ -1,0 +1,6 @@
+{
+  "name": "Okyanus Yörüngesi",
+  "description": "Dünya okyanuslarının doğal akıntıları, mercan adaları ve girdapları arasında yörünge atlayışları yapacağınız deniz temalı arcade oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
